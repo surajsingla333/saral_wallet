@@ -29,7 +29,7 @@
     "webpack": "^4.42.1"
   },
   "dependencies": {
-    "@babel/runtime": "^7.9.2",
+    "@babel/runtime": "^7.29.17",
     "bip39": "^3.0.2",
     "bootstrap": "^4.4.1",
     "conseiljs": "^0.4.1",
